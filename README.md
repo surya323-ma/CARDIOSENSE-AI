@@ -21,7 +21,7 @@ Built with a sleek **Crimson UI**, this system provides:
 - 📋 Patient report generation  
 
 ---
-
+## [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/surya323-ma/cardiosense-ai?utm_source=readme&utm_medium=badge)
 ## ⚙️ Tech Stack
 
 | Layer | Technology |
